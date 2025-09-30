@@ -1,0 +1,27 @@
+/* If 'Press Start 2P' is not available, a generic pixel font can be used */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+    background: radial-gradient(circle at center, #333 0%, #000 100%);
+    color: #fff;
+    text-align: center;
+    overflow: hidden; /* Prevent scrollbars if canvas is slightly larger */
+}
+
+h1 {
+    font-family: 'Press Start 2P', cursive; /* Pixel font if available */
+    color: #ff0000; /* Red for intensity */
+    text-shadow: 2px 2px 5px rgba(255, 0, 0, 0.5);
+}
+
+canvas {
+    background-color: rgba(0, 0, 0, 0.5); /* Slightly transparent to show background */
+    border: 2px solid #ff0000; /* Red border for intensity */
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+    animation: pulseBorder 1.5s infinite alternate; /* Pulsing effect */
+}
+
+@keyframes pulseBorder {
+    from { border-color: #ff0000; box-shadow: 0 0 15px rgba(255, 0, 0, 0.7); }
+    to { border-color: #ffa500; box-shadow: 0 0 25px rgba(255, 165, 0, 0.9); }
+}
